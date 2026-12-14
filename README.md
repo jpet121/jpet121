@@ -10,5 +10,5 @@ Use these three repositories in order to turn a request into a delivered solutio
 
 ## Codex Context and Skill Tools
 
-- **[Codex Token Mods](https://github.com/jpet121/Codex-Token-Mods)** — Manage what Codex reads, preserve full source results, and save handoffs between sessions.
-- **[Codex Detox](https://github.com/jpet121/Codex-Detox)** — Find duplicate or conflicting Codex skills, preview changes, and restore archived skills when needed.
+- **[Codex Token Mods](https://github.com/jpet121/Codex-Token-Mods)** manage what Codex reads, preserve full source results, and save handoffs between sessions.
+- **[Codex Detox](https://github.com/jpet121/Codex-Detox)** find duplicate or conflicting Codex skills, preview changes, and restore archived skills when needed.
