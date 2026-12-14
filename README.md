@@ -10,5 +10,8 @@ Use these three repositories in order to turn a request into a delivered solutio
 
 ## Codex Context and Skill Tools
 
-- **[Codex Token Mods](https://github.com/jpet121/Codex-Token-Mods)** manage what Codex reads, preserve full source results, and save handoffs between sessions.
-- **[Codex Detox](https://github.com/jpet121/Codex-Detox)** find duplicate or conflicting Codex skills, preview changes, and restore archived skills when needed.
+Use these tools to manage Codex context, carry work between sessions, and maintain its skills and configuration:
+
+1. **[Codex Token Mods](https://github.com/jpet121/Codex-Token-Mods)** brings nine context and session helpers into Codex. It shortens eligible file and connector reads while preserving full originals, saves session handoffs, and reports observed token and cache usage. It also suggests effort, runs requested independent model workers, supports bounded research with citations, and creates smaller local image previews with coordinate mapping. Settings can apply globally or per chat; full-source requests remain available whenever exact wording matters.
+
+2. **[Codex Detox](https://github.com/jpet121/Codex-Detox)** audits Codex skills, project instructions, and MCP configuration for duplicates, conflicting instructions, and setup problems. It compares instruction text, helper files, and assets, then provides an HTML report and exact cleanup previews. After approval, it can archive eligible duplicate skills and restore them through recorded receipts, with recovery checks for interrupted moves and occupied destinations. Where supported by the host, it also helps review chats and schedules and manage approved schedule pauses and resumes.
