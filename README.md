@@ -14,7 +14,7 @@ Use these tools to manage Codex context, carry work between sessions, and mainta
 
 1. **[Codex Token Mods](https://github.com/jpet121/Codex-Token-Mods)** Codex Detox adds nine tools to help Codex use less context and carry work between chats. It can shorten supported file and connector reads while keeping the full source intact. It saves handoffs so you can pick up where you left off. It also reports observed token and cache usage.
 
-                                                                        It suggests a reasoning effort level, runs independent model workers when you ask, and keeps research within the limits you set. Research results include citations. It also creates smaller local image previews and maps preview coordinates back to the original image.
+It suggests a reasoning effort level, runs independent model workers when you ask, and keeps research within the limits you set. Research results include citations. It also creates smaller local image previews and maps preview coordinates back to the original image.
 
 Apply settings across all chats or adjust them for one chat. Ask for the full source whenever exact wording matters.
 
