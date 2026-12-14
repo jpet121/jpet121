@@ -12,14 +12,14 @@ Use these three repositories in order to turn a request into a delivered solutio
 
 Use these tools to manage Codex context, carry work between sessions, and maintain its skills and configuration:
 
-1. **[Codex Token Mods](https://github.com/jpet121/Codex-Token-Mods)** Codex Detox adds nine tools to help Codex use less context and carry work between chats. It can shorten supported file and connector reads while keeping the full source intact. It saves handoffs so you can pick up where you left off. It also reports observed token and cache usage.
+1. **[Codex Token Mods](https://github.com/jpet121/Codex-Token-Mods)** adds nine tools to help Codex use less context and carry work between chats. It can shorten supported file and connector reads while keeping the full source intact. It saves handoffs so you can pick up where you left off. It also reports observed token and cache usage.
 
-It suggests a reasoning effort level, runs independent model workers when you ask, and keeps research within the limits you set. Research results include citations. It also creates smaller local image previews and maps preview coordinates back to the original image.
+   It suggests a reasoning effort level, runs independent model workers when you ask, and keeps research within the limits you set. Research results include citations. It also creates smaller local image previews and maps preview coordinates back to the original image.
 
-Apply settings across all chats or adjust them for one chat. Ask for the full source whenever exact wording matters.
+   Apply settings across all chats or adjust them for one chat. Ask for the full source whenever exact wording matters.
 
-2. **[Codex Detox](https://github.com/jpet121/Codex-Detox)** It checks Codex skills, project instructions, and MCP settings for duplicates, conflicting instructions, and setup problems. It compares instruction text, helper files, and assets. The HTML report shows what it found and exactly what each proposed cleanup would change.
+2. **[Codex Detox](https://github.com/jpet121/Codex-Detox)** checks Codex skills, project instructions, and MCP settings for duplicates, conflicting instructions, and setup problems. It compares instruction text, helper files, and assets. The HTML report shows what it found and exactly what each proposed cleanup would change.
 
-With your approval, it can archive eligible duplicate skills. It records each move so you can restore the skill later. It also checks for interrupted moves and whether the destination is already in use.
+   With your approval, it can archive eligible duplicate skills. It records each move so you can restore the skill later. It also checks for interrupted moves and whether the destination is already in use.
 
-Where the host supports it, you can review chats and schedules. You can also approve schedule pauses and resumes.
+   Where the host supports it, you can review chats and schedules. You can also approve schedule pauses and resumes.
