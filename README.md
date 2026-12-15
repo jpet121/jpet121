@@ -24,4 +24,4 @@ Use these tools to manage Codex context, carry work between sessions, and mainta
 
    Where the host supports it, you can review chats and schedules. You can also approve schedule pauses and resumes.
 
-3. **[clean-code-docs](https://github.com/jpet121/clean-code-docs)** provides one standalone `SKILL.md` for the cleanup already built into Human Workflow Tasker. Use it independently on Python, Rust, or mixed projects while preserving functionality, requirements, and original tests. It shows measured before-and-after visuals with code, tests, and docs separated.
+3. **[Clean-Code-Docs](https://github.com/jpet121/clean-code-docs)** provides one standalone `SKILL.md` for the cleanup already built into Human Workflow Tasker. Use it independently on Python, Rust, or mixed projects while preserving functionality, requirements, and original tests. It shows measured before-and-after visuals with code, tests, and docs separated.
