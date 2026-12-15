@@ -23,3 +23,5 @@ Use these tools to manage Codex context, carry work between sessions, and mainta
    With your approval, it can archive eligible duplicate skills. It records each move so you can restore the skill later. It also checks for interrupted moves and whether the destination is already in use.
 
    Where the host supports it, you can review chats and schedules. You can also approve schedule pauses and resumes.
+
+3. **[clean-code-docs](https://github.com/jpet121/clean-code-docs)** provides one standalone `SKILL.md` for the cleanup already built into Human Workflow Tasker. Use it independently on Python, Rust, or mixed projects while preserving functionality, requirements, and original tests. It shows measured before-and-after visuals with code, tests, and docs separated.
