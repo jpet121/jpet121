@@ -18,10 +18,10 @@ Use these tools to manage Codex context, carry work between sessions, and mainta
 
    Apply settings across all chats or adjust them for one chat. Ask for the full source whenever exact wording matters.
 
-2. **[Codex Detox](https://github.com/jpet121/Codex-Detox)** checks Codex skills, project instructions, and MCP settings for duplicates, conflicting instructions, and setup problems. It compares instruction text, helper files, and assets. The HTML report shows what it found and exactly what each proposed cleanup would change.
+2. **[Codex Detox](https://github.com/jpet121/Codex-Detox)** guides Codex through an audit of a project's setup. Review instructions and memory, skills, chats and interface clutter, MCP connections, and scheduled work. Review findings in chat or a private HTML report, then preview an exact plan before approving changes.
 
-   With your approval, it can archive eligible duplicate skills. It records each move so you can restore the skill later. It also checks for interrupted moves and whether the destination is already in use.
+   It compares complete skill bundles, including instructions, helpers, and assets, and checks for duplicates, conflicts, and broken guidance links.
 
-   Where the host supports it, you can review chats and schedules. You can also approve schedule pauses and resumes.
+   With your approval, it can repair project guidance, archive eligible duplicate skills, and coordinate supported chat or schedule changes. It records progress for verification and recovery, handles interrupted operations, and preserves later edits. Account actions require supported host tools and fresh state checks; unavailable actions stay pending. Missing history stays unknown.
 
 3. **[Clean-Code-Docs](https://github.com/jpet121/clean-code-docs)** provides one standalone `SKILL.md` for the cleanup already built into Human Workflow Tasker. Use it independently on Python, Rust, or mixed projects while preserving functionality, requirements, and original tests. It shows measured before-and-after visuals with code, tests, and docs separated.
