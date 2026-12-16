@@ -12,13 +12,15 @@ Use these three repositories in order to turn a request into a delivered solutio
 
 Use these tools to manage Codex context, carry work between sessions, and maintain its skills and configuration:
 
-1. **[Codex Token Mods](https://github.com/jpet121/Codex-Token-Mods)** provides nine context helpers for Codex on Windows and Linux. Shorten eligible file and connector reads while retaining saved originals with integrity checks. Recover full text or exact byte ranges when wording matters.
+1. **[Codex Token Mods](https://github.com/jpet121/Codex-Token-Mods) — v1.2.0 for Windows and Linux.** Use nine helpers to manage Codex context, recover original sources, and carry work between chats.
 
-   Prepare handoffs from captured chats, tool history, and workspace evidence. Inspect observed input, cached-input, and output counts.
+   **Install v1.2.0:** [Windows ZIP](https://github.com/jpet121/Codex-Token-Mods/releases/download/v1.2.0/Codex-Token-Mods-1.2.0-Windows.zip) · [Linux tarball](https://github.com/jpet121/Codex-Token-Mods/releases/download/v1.2.0/Codex-Token-Mods-1.2.0-Linux.tar.gz) · [Platform guide](https://github.com/jpet121/Codex-Token-Mods/blob/main/START_HERE.md).
 
-   Request bounded research and independent model workers through your signed-in Codex account. Keep citations, source gaps, normal approvals, and manual model/effort choices visible. Create smaller local image previews and map their coordinates back to originals.
+   Shorten supported file and connector reads while retaining saved originals with integrity checks. Recover full text or exact byte ranges when wording matters. Prepare handoffs from captured chats, tool history, and workspace evidence.
 
-   Install the verified rebuild through the [platform guide](https://github.com/jpet121/Codex-Token-Mods/blob/main/START_HERE.md).
+   Inspect observed input, cached-input, and output counts. Request bounded research and independent workers through your signed-in Codex account. Keep normal approvals, sandbox protections, and manual model/effort choices. Create local image previews and map coordinates back to originals.
+
+   Both installers passed all 70 preserved tests on their platforms. Fresh public downloads also passed native Codex installation checks. [Read the published verification](https://github.com/jpet121/Codex-Token-Mods/blob/main/VERIFICATION.md#published-v120-results).
 
 2. **[Codex Detox](https://github.com/jpet121/Codex-Detox)** guides Codex through an audit of a project's setup. Review instructions and memory, skills, chats and interface clutter, MCP connections, and scheduled work. Review findings in chat or a private HTML report, then preview an exact plan before approving changes.
 
