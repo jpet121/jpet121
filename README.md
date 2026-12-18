@@ -1,12 +1,16 @@
 ## AI-Assisted Solution Build Workflow
 
-Use these three repositories in order to turn a request into a delivered solution:
+Use these four repositories to turn a request into a tested, delivered solution.
 
 1. **[Requirements-Tasker](https://github.com/jpet121/Requirements-Tasker)** turns a request into reviewed requirements and acceptance criteria. It hands off `REQUIREMENTS.md`, source traceability, and scoped decisions to Simplest Solution Tasker.
 
 2. **[Simplest-Solution-Tasker](https://github.com/jpet121/Simplest-Solution-Tasker)** selects the simplest solution that meets those requirements. It hands off the reviewed `SOLUTION.md`, requirement mapping, and `BUILD_HANDOFF.md` to Human Workflow Tasker.
 
-3. **[Human-Workflow-Tasker](https://github.com/jpet121/Human-Workflow-Tasker)** carries the selected solution through design, build, verification, human validation, and delivery. It includes built-in code and docs cleanup, protected tests, and a visual before-and-after dashboard. It hands the owner the built result, verification records, delivery instructions, and maintenance records.
+3. **[Human-Workflow-Tasker](https://github.com/jpet121/Human-Workflow-Tasker)** turns the selected solution into a working build. It checks the design against the requirements, plans the work, and runs the original tests before cleanup.
+
+4. **[Build-Quality-and-Cleanup](https://github.com/jpet121/Build-Quality-and-Cleanup)** audits a passing Python, Rust, or mixed build before final verification. It tracks findings, protects original tests, and measures code and documentation changes against the baseline.
+
+   Return the build and cleanup evidence to **Human Workflow Tasker** for final verification, human validation, delivery, and maintenance instructions.
 
 ## Codex Context and Skill Tools
 
