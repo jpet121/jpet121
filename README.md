@@ -37,3 +37,11 @@ Check proposals and calendar changes for Oracle Human Capital Management (HCM) a
 
 2. **[K–12 Calendar Launcher](https://github.com/jpet121/K12-Calendar-Launcher)**  
    Assign school holidays to multiple calendars in Excel. Check the batch before you send it to Oracle HCM.
+
+## Developer tools for GitHub
+
+1. **[Profile Curator](https://github.com/jpet121/Profile-Curator-Public)**  
+   Review a proposed GitHub profile README and up to six repository pins together to catch missing links before publishing.
+
+2. **[RepoBrief](https://github.com/jpet121/RepoBrief)**  
+   Generate a GitHub README, description and topics. Check which project files support each suggested keyword.
