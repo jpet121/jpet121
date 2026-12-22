@@ -38,10 +38,15 @@ Check proposals and calendar changes for Oracle Human Capital Management (HCM) a
 2. **[K–12 Calendar Launcher](https://github.com/jpet121/K12-Calendar-Launcher)**  
    Assign school holidays to multiple calendars in Excel. Check the batch before you send it to Oracle HCM.
 
-## Developer tools for GitHub
+## GitHub and LinkedIn Profile Workflow
 
-1. **[Profile Curator](https://github.com/jpet121/Profile-Curator-Public)**  
-   Review a proposed GitHub profile README and up to six repository pins together to catch missing links before publishing.
+Start with a repository, organize your GitHub profile, then use that work to update LinkedIn.
 
-2. **[RepoBrief](https://github.com/jpet121/RepoBrief)**  
-   Generate a GitHub README, description and topics. Check which project files support each suggested keyword.
+1. **[RepoBrief-Public](https://github.com/jpet121/RepoBrief-Public)**  
+   Draft a README, repository description and topics. Check which project files support each suggested keyword.
+
+2. **[Profile-Curator-Public](https://github.com/jpet121/Profile-Curator-Public)**  
+   Organize related repositories and compare proposed pins with your profile README to catch missing or repeated links.
+
+3. **[LinkedIn-Studio-Public](https://github.com/jpet121/LinkedIn-Studio-Public)**  
+   Compare your LinkedIn profile with your public GitHub projects and review suggested edits to About, Projects, Featured and Skills.
