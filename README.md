@@ -1,18 +1,18 @@
 ## Standalone development tools
 
-Choose the tool that fits your task. Each repository works on its own. You can also combine tools in any order that fits your project.
+Start with a request, compare designs, build the workflow or audit an existing project. Each tool works independently.
 
 - **[Requirements Tasker](https://github.com/jpet121/Requirements-Tasker)**  
    Turn a request into acceptance criteria so developers and reviewers agree on what to test.
 
 - **[Simplest Solution Tasker](https://github.com/jpet121/Simplest-Solution-Tasker)**  
-   Compare designs against each requirement. Hand the build team the simplest plan that meets them all.
+   Check which designs cover every acceptance case. Compare user steps, dependencies and maintenance.
 
 - **[Human Workflow Tasker](https://github.com/jpet121/Human-Workflow-Tasker)**  
-   Build and test the workflow. Trace each design decision back to the original request.
+   Build and test one stage at a time. Resume from a saved checkpoint and hand off the next step.
 
 - **[Build Quality and Cleanup](https://github.com/jpet121/Build-Quality-and-Cleanup)**  
-   Audit Python and Rust projects. Record defects and compare each fix with the original build.
+   Compare Python and Rust projects with a saved baseline. Check test evidence and review unresolved findings.
 
 ## Project improvement tools
 
