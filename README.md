@@ -15,10 +15,10 @@ Use each tool separately or follow these steps to build and test a solution.
    Audit Python and Rust projects. Record defects and compare each fix with the original build.
 
 5. **[100X Quality & Speed](https://github.com/jpet121/100x-quality-speed)**  
-   Run performance tests on the same workload. See which changes improve results and still pass verification.
+   Build an independent version from scratch. Compare speed, failures and test results on the same workload.
 
 6. **[Clean Code Docs](https://github.com/jpet121/Clean-Code-Docs)**  
-   Simplify Python and Rust code and documentation. Rerun the original tests to check for changes in behavior.
+   Simplify Python and Rust code and documentation. Rerun the original tests and review every finding before accepting changes.
 
 ## Codex Context and Skill Tools
 
