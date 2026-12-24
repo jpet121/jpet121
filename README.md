@@ -1,23 +1,25 @@
-## AI-Assisted Solution Build Workflow
+## Standalone development tools
 
-Use each tool separately or follow these steps to build and test a solution.
+Choose the tool that fits your task. Each repository works on its own. You can also combine tools in any order that fits your project.
 
-1. **[Requirements Tasker](https://github.com/jpet121/Requirements-Tasker)**  
+- **[Requirements Tasker](https://github.com/jpet121/Requirements-Tasker)**  
    Turn a request into acceptance criteria so developers and reviewers agree on what to test.
 
-2. **[Simplest Solution Tasker](https://github.com/jpet121/Simplest-Solution-Tasker)**  
+- **[Simplest Solution Tasker](https://github.com/jpet121/Simplest-Solution-Tasker)**  
    Compare designs against each requirement. Hand the build team the simplest plan that meets them all.
 
-3. **[Human Workflow Tasker](https://github.com/jpet121/Human-Workflow-Tasker)**  
+- **[Human Workflow Tasker](https://github.com/jpet121/Human-Workflow-Tasker)**  
    Build and test the workflow. Trace each design decision back to the original request.
 
-4. **[Build Quality and Cleanup](https://github.com/jpet121/Build-Quality-and-Cleanup)**  
+- **[Build Quality and Cleanup](https://github.com/jpet121/Build-Quality-and-Cleanup)**  
    Audit Python and Rust projects. Record defects and compare each fix with the original build.
 
-5. **[100X Quality & Speed](https://github.com/jpet121/100x-quality-speed)**  
+## Project improvement tools
+
+- **[100X Quality & Speed](https://github.com/jpet121/100x-quality-speed)**  
    Build an independent version from scratch. Compare speed, failures and test results on the same workload.
 
-6. **[Clean Code Docs](https://github.com/jpet121/Clean-Code-Docs)**  
+- **[Clean Code Docs](https://github.com/jpet121/Clean-Code-Docs)**  
    Simplify Python and Rust code and documentation. Rerun the original tests and review every finding before accepting changes.
 
 ## Codex Context and Skill Tools
