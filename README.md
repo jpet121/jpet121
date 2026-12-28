@@ -1,4 +1,4 @@
-## Standalone development tools
+## Standalone Development Tools
 
 Start with a request, compare designs, build the workflow or audit an existing project. Each tool works independently.
 
@@ -14,7 +14,7 @@ Start with a request, compare designs, build the workflow or audit an existing p
 - **[Build Quality and Cleanup](https://github.com/jpet121/Build-Quality-and-Cleanup)**  
    Compare Python and Rust projects with a saved baseline. Check test evidence and review unresolved findings.
 
-## Project improvement tools
+## Project Improvement Tools
 
 - **[100X Quality & Speed](https://github.com/jpet121/100x-quality-speed)**  
    Build an independent version from scratch. Compare speed, failures and test results on the same workload.
