@@ -42,13 +42,16 @@ Check proposals and calendar changes for Oracle Human Capital Management (HCM) a
 
 ## GitHub and LinkedIn Profile Workflow
 
-Start with a repository, organize your GitHub profile, then use that work to update LinkedIn.
+Check your project before publishing, prepare its README, organize your GitHub profile, then use that work to update LinkedIn.
 
-1. **[RepoBrief-Public](https://github.com/jpet121/RepoBrief-Public)**  
+1. **[Repo Auditor Public](https://github.com/jpet121/Repo-Auditor-Public)**  
+   Point Codex, Gemini CLI or Claude Code to Repo Auditor and ask it to check your project folder for possible secrets, broken links and duplicate files before publishing.
+
+2. **[RepoBrief-Public](https://github.com/jpet121/RepoBrief-Public)**  
    Draft a README, repository description and topics. Check which project files support each suggested keyword.
 
-2. **[Profile-Curator-Public](https://github.com/jpet121/Profile-Curator-Public)**  
+3. **[Profile-Curator-Public](https://github.com/jpet121/Profile-Curator-Public)**  
    Organize related repositories and compare proposed pins with your profile README to catch missing or repeated links.
 
-3. **[LinkedIn-Studio-Public](https://github.com/jpet121/LinkedIn-Studio-Public)**  
+4. **[LinkedIn-Studio-Public](https://github.com/jpet121/LinkedIn-Studio-Public)**  
    Compare your LinkedIn profile with your public GitHub projects and review suggested edits to About, Projects, Featured and Skills.
