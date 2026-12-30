@@ -1,4 +1,4 @@
-These tools help teams plan software projects, improve code quality, and publish their work. The collection also covers Codex context and Oracle HCM.
+These tools help plan software projects, improve code quality, and publish their work. The collection also covers Codex context and Oracle HCM.
 
 ## Requirements and Delivery
 
