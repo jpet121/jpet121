@@ -65,7 +65,7 @@ Check your project before publishing, prepare its README, organize your GitHub p
    Track a code review locally from the first finding to a retest, with a record of each decision and the evidence behind each fix.
 
 - **[Folder-First Builder](https://github.com/jpet121/Folder-First-Builder)**  
-   Save requirements, decisions and progress in one project folder so you can resume work in a new chat.
+   Build reusable tools with folders, plain-English instructions and templates. Your AI assistant runs them. Add software only when needed.
 
 - **[YouTube Transcript Tasker](https://github.com/jpet121/YouTube-Transcript-Tasker)**  
    Collect YouTube transcripts in batches. Resume interrupted work without losing the source links.
