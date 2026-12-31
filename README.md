@@ -28,7 +28,7 @@ Start with a request, choose a design, then test and refine the build. Use the s
 6. **[Clean Code Docs](https://github.com/jpet121/Clean-Code-Docs)**  
    Simplify Python and Rust code and documentation. Rerun the original tests to check for changes in behavior.
 
-## Oracle Cloud and HCM
+## Oracle Cloud HCM
 
 Check proposals and calendar changes for Oracle Human Capital Management (HCM) and Enterprise Resource Planning (ERP).
 
