@@ -1,6 +1,6 @@
 I build tools for planning, testing and publishing software with AI. I also work on Oracle Cloud applications and utilities for large files.
 
-## Codex prompts and context
+## Prompts and Context
 
 - **[LEAP](https://github.com/jpet121/LEAP-AI-Execution-System)** — Compile plain-language instructions into a reusable XML prompt in Codex. Review the saved prompt, then run it with new inputs in a fresh chat. 
 - **[Codex Detox](https://github.com/jpet121/Codex-Detox)** — Audit Codex instructions and linked guides to see what takes up context before editing files.
