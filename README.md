@@ -2,7 +2,7 @@ I build tools for planning, testing and publishing software with AI. I also work
 
 ## Codex prompts and context
 
-- **[LEAP](https://github.com/jpet121/LEAP-AI-Execution-System)** — Compile plain-language instructions into a reusable XML prompt in Codex. Review the saved prompt, then run it with new inputs in a fresh chat. LEAP checks the file locally before Codex runs the task. For example, save the rules for extracting action items once, then supply each week’s meeting notes.
+- **[LEAP](https://github.com/jpet121/LEAP-AI-Execution-System)** — Compile plain-language instructions into a reusable XML prompt in Codex. Review the saved prompt, then run it with new inputs in a fresh chat. 
 - **[Codex Detox](https://github.com/jpet121/Codex-Detox)** — Audit Codex instructions and linked guides to see what takes up context before editing files.
 - **[Codex Token Mods](https://github.com/jpet121/Codex-Token-Mods)** — Shorten large tool results, recover exact source text and carry work into a new chat.
 
