@@ -42,16 +42,19 @@ Check proposals and calendar changes for Oracle Human Capital Management (HCM) a
 
 Check your project before publishing, prepare its README, organize your GitHub profile, then use that work to update LinkedIn.
 
-1. **[Repo Auditor](https://github.com/jpet121/Repo-Auditor-Public)**  
-   Scan a local project for possible secrets, broken links and duplicate files. Prepare a reviewed copy for publication.
+1. **[RepoCheck](https://github.com/jpet121/RepoCheck)**  
+   Track a code review locally from the first finding to a retest, with a record of each decision and the evidence behind each fix.
 
 2. **[RepoBrief](https://github.com/jpet121/RepoBrief-Public)**  
    Draft a README, repository description and topics. Check which project files support each suggested keyword.
 
-3. **[Profile Curator](https://github.com/jpet121/Profile-Curator-Public)**  
+3. **[Repo Auditor](https://github.com/jpet121/Repo-Auditor-Public)**  
+   Scan a local project for possible secrets, broken links and duplicate files. Prepare a reviewed copy for publication.
+
+4. **[Profile Curator](https://github.com/jpet121/Profile-Curator-Public)**  
    Organize related repositories and compare proposed pins with your profile README to catch missing or repeated links.
 
-4. **[LinkedIn Studio](https://github.com/jpet121/LinkedIn-Studio-Public)**  
+5. **[LinkedIn Studio](https://github.com/jpet121/LinkedIn-Studio-Public)**  
    Compare your LinkedIn profile with your public GitHub projects and review suggested edits to About, Projects, Featured and Skills.
 
 ## Files and documents
@@ -60,9 +63,6 @@ Check your project before publishing, prepare its README, organize your GitHub p
 - **[AI Readable Copies](https://github.com/jpet121/AI-Readable-Copies)** — Convert PDFs and Office documents locally into Markdown with linked images and references to the original files.
 
 ## Other Independent Projects
-
-- **[RepoCheck](https://github.com/jpet121/RepoCheck)**  
-   Track a code review locally from the first finding to a retest, with a record of each decision and the evidence behind each fix.
 
 - **[Folder-First Builder](https://github.com/jpet121/Folder-First-Builder)**  
    Build reusable tools with folders, plain-English instructions and templates. Your AI assistant runs them. Add software only when needed.
