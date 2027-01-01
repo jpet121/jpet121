@@ -1,70 +1,75 @@
-I build tools for planning, testing and publishing software with AI. I also work on Oracle Cloud applications and utilities for large files.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/jpet121-dark.svg">
+  <img alt="JPET121 — Jan Petreczko · 19 tools in 6 categories" src="./assets/jpet121-light.svg" width="100%">
+</picture>
 
-## Prompts and Context
+I build tools for planning, testing and publishing software with AI. I also build Oracle Cloud applications and utilities for working with large files.
 
-- **[LEAP](https://github.com/jpet121/LEAP-AI-Execution-System)** — Compile plain-language instructions into a reusable XML prompt in Codex. Review the saved prompt, then run it with new inputs in a fresh chat. 
-- **[Codex Detox](https://github.com/jpet121/Codex-Detox)** — Audit Codex instructions and linked guides to see what takes up context before editing files.
+[Prompts](#prompts-and-context) &nbsp;·&nbsp; [Build workflow](#build-workflow) &nbsp;·&nbsp; [Oracle Cloud](#oracle-cloud) &nbsp;·&nbsp; [Publishing](#publishing) &nbsp;·&nbsp; [Files](#files-and-documents) &nbsp;·&nbsp; [Other tools](#other-tools)
 
-## AI-Assisted Solution Build Workflow
+## Prompts and context
 
-Start with a request, choose a design, then test and refine the build. Use the steps that fit your project.
+<table>
+  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>01</code></td><td><strong><a href="https://github.com/jpet121/LEAP-AI-Execution-System">LEAP</a></strong></td><td>Turn plain English into a reusable XML prompt for Codex.</td></tr>
+    <tr><td><code>02</code></td><td><strong><a href="https://github.com/jpet121/Codex-Detox">Codex Detox</a></strong></td><td>See which instructions and guides take up the most context in Codex.</td></tr>
+  </tbody>
+</table>
 
-1. **[Requirements Tasker](https://github.com/jpet121/Requirements-Tasker)**  
-   Turn a request into acceptance criteria so developers and reviewers agree on what to test.
+## Build workflow
 
-2. **[Simplest Solution Tasker](https://github.com/jpet121/Simplest-Solution-Tasker)**  
-   Compare designs against each requirement. Hand the build team the simplest plan that meets them all.
+<table>
+  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>03</code></td><td><strong><a href="https://github.com/jpet121/Requirements-Tasker">Requirements Tasker</a></strong></td><td>Turn a request into acceptance criteria you can test.</td></tr>
+    <tr><td><code>04</code></td><td><strong><a href="https://github.com/jpet121/Simplest-Solution-Tasker">Simplest Solution Tasker</a></strong></td><td>Compare designs and pick the simplest one that meets every requirement.</td></tr>
+    <tr><td><code>05</code></td><td><strong><a href="https://github.com/jpet121/Human-Workflow-Tasker">Human Workflow Tasker</a></strong></td><td>Build and test in stages, with checkpoints tied to requirements.</td></tr>
+    <tr><td><code>06</code></td><td><strong><a href="https://github.com/jpet121/Build-Quality-and-Cleanup">Build Quality and Cleanup</a></strong></td><td>Find defects in Python and Rust projects and verify each fix.</td></tr>
+    <tr><td><code>07</code></td><td><strong><a href="https://github.com/jpet121/100x-quality-speed">100X Quality &amp; Speed</a></strong></td><td>Benchmark changes on the same workload and check that tests still pass.</td></tr>
+    <tr><td><code>08</code></td><td><strong><a href="https://github.com/jpet121/Clean-Code-Docs">Clean Code Docs</a></strong></td><td>Simplify Python and Rust code and docs, then rerun the original tests.</td></tr>
+  </tbody>
+</table>
 
-3. **[Human Workflow Tasker](https://github.com/jpet121/Human-Workflow-Tasker)**  
-   Build and test one stage at a time. Save checkpoints and trace decisions back to approved requirements.
+## Oracle Cloud
 
-4. **[Build Quality and Cleanup](https://github.com/jpet121/Build-Quality-and-Cleanup)**  
-   Audit Python and Rust projects for defects and cleanup opportunities. Record evidence for each fix and verify the final build.
+<table>
+  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>09</code></td><td><strong><a href="https://github.com/jpet121/Enterprise-AI-Advisory-System">Enterprise AI Advisory System</a></strong></td><td>Check HCM and ERP proposals against Oracle Fusion Cloud documentation.</td></tr>
+    <tr><td><code>10</code></td><td><strong><a href="https://github.com/jpet121/K12-Calendar-Launcher">K–12 Calendar Launcher</a></strong></td><td>Assign school holidays in Excel and review updates before sending them to Oracle HCM.</td></tr>
+  </tbody>
+</table>
 
-5. **[100X Quality & Speed](https://github.com/jpet121/100x-quality-speed)**  
-   Run performance tests on the same workload. See which changes improve results and still pass verification.
+## Publishing
 
-6. **[Clean Code Docs](https://github.com/jpet121/Clean-Code-Docs)**  
-   Simplify Python and Rust code and documentation. Rerun the original tests to check for changes in behavior.
-
-## Oracle Cloud HCM
-
-Check proposals and calendar changes for Oracle Human Capital Management (HCM) and Enterprise Resource Planning (ERP).
-
-- **[Enterprise AI Advisory System](https://github.com/jpet121/Enterprise-AI-Advisory-System)**  
-   Check Oracle Fusion Cloud HCM and ERP claims against product documentation before you submit a proposal.
-
-- **[K–12 Calendar Launcher](https://github.com/jpet121/K12-Calendar-Launcher)**  
-   Assign school holidays to multiple calendars in Excel. Check the batch before you send it to Oracle HCM.
-
-## GitHub and LinkedIn Profile Workflow
-
-Check your project before publishing, prepare its README, organize your GitHub profile, then use that work to update LinkedIn.
-
-1. **[RepoCheck](https://github.com/jpet121/RepoCheck)**  
-   Track a code review locally from the first finding to a retest, with a record of each decision and the evidence behind each fix.
-
-2. **[RepoBrief](https://github.com/jpet121/RepoBrief-Public)**  
-   Draft a README, repository description and topics. Check which project files support each suggested keyword.
-
-3. **[Repo Auditor](https://github.com/jpet121/Repo-Auditor-Public)**  
-   Scan a local project for possible secrets, broken links and duplicate files. Prepare a reviewed copy for publication.
-
-4. **[Profile Curator](https://github.com/jpet121/Profile-Curator-Public)**  
-   Organize related repositories and compare proposed pins with your profile README to catch missing or repeated links.
-
-5. **[LinkedIn Studio](https://github.com/jpet121/LinkedIn-Studio-Public)**  
-   Compare your LinkedIn profile with your public GitHub projects and review suggested edits to About, Projects, Featured and Skills.
+<table>
+  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>11</code></td><td><strong><a href="https://github.com/jpet121/RepoCheck">RepoCheck</a></strong></td><td>Track code review findings from the first report through the retest.</td></tr>
+    <tr><td><code>12</code></td><td><strong><a href="https://github.com/jpet121/RepoBrief-Public">RepoBrief</a></strong></td><td>Draft a README, description and topics from the files in a repository.</td></tr>
+    <tr><td><code>13</code></td><td><strong><a href="https://github.com/jpet121/Repo-Auditor-Public">Repo Auditor</a></strong></td><td>Check for exposed secrets, broken links and duplicates before publishing.</td></tr>
+    <tr><td><code>14</code></td><td><strong><a href="https://github.com/jpet121/Profile-Curator-Public">Profile Curator</a></strong></td><td>Compare pinned repositories with your profile README to spot gaps and repeats.</td></tr>
+    <tr><td><code>15</code></td><td><strong><a href="https://github.com/jpet121/LinkedIn-Studio-Public">LinkedIn Studio</a></strong></td><td>Use public GitHub projects to draft updates for your LinkedIn profile.</td></tr>
+  </tbody>
+</table>
 
 ## Files and documents
 
-- **[File Whittle](https://github.com/jpet121/File-Whittle)** — Filter and split large CSV, TSV and gzip-compressed files on Linux and Windows with low memory use.
-- **[AI Readable Copies](https://github.com/jpet121/AI-Readable-Copies)** — Convert PDFs and Office documents locally into Markdown with linked images and references to the original files.
+<table>
+  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>16</code></td><td><strong><a href="https://github.com/jpet121/File-Whittle">File Whittle</a></strong></td><td>Filter and split large CSV, TSV and gzip files with limited memory.</td></tr>
+    <tr><td><code>17</code></td><td><strong><a href="https://github.com/jpet121/AI-Readable-Copies">AI Readable Copies</a></strong></td><td>Convert PDFs and Office files to Markdown locally, preserving links to images and sources.</td></tr>
+  </tbody>
+</table>
 
-## Other Independent Projects
+## Other tools
 
-- **[Folder-First Builder](https://github.com/jpet121/Folder-First-Builder)**  
-   Build reusable tools with folders, plain-English instructions and templates. Your AI assistant runs them. Add software only when needed.
-
-- **[YouTube Transcript Tasker](https://github.com/jpet121/YouTube-Transcript-Tasker)**  
-   Collect YouTube transcripts in batches. Resume interrupted work without losing the source links.
+<table>
+  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>18</code></td><td><strong><a href="https://github.com/jpet121/Folder-First-Builder">Folder-First Builder</a></strong></td><td>Build reusable AI tools with folders, instructions and templates.</td></tr>
+    <tr><td><code>19</code></td><td><strong><a href="https://github.com/jpet121/YouTube-Transcript-Tasker">YouTube Transcript Tasker</a></strong></td><td>Collect transcripts in batches and resume interrupted jobs with source links intact.</td></tr>
+  </tbody>
+</table>
