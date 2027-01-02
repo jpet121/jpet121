@@ -5,71 +5,61 @@
 
 I build tools for planning, testing and publishing software with AI. I also build Oracle Cloud applications and utilities for working with large files.
 
-[Prompts](#prompts-and-context) &nbsp;·&nbsp; [Build workflow](#build-workflow) &nbsp;·&nbsp; [Oracle Cloud](#oracle-cloud) &nbsp;·&nbsp; [Publishing](#publishing) &nbsp;·&nbsp; [Files](#files-and-documents) &nbsp;·&nbsp; [Other tools](#other-tools)
+## AI-Assisted Solution Build Workflow
 
-## Prompts and context
+Follow these projects in the listed order.
 
-<table>
-  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
-  <tbody>
-    <tr><td><code>01</code></td><td><strong><a href="https://github.com/jpet121/LEAP-AI-Execution-System">LEAP</a></strong></td><td>Turn plain English into a reusable XML prompt for Codex.</td></tr>
-    <tr><td><code>02</code></td><td><strong><a href="https://github.com/jpet121/Codex-Detox">Codex Detox</a></strong></td><td>See which instructions and guides take up the most context in Codex.</td></tr>
-  </tbody>
-</table>
+1. **[Application Archaeologist](https://github.com/jpet121/Application-Archaeologist)**  
+   Build an evidence-based application handover from unfamiliar source code. Trace what survives a failure, when to retry and how to verify recovery.
 
-## Build workflow
+2. **[Requirements Tasker](https://github.com/jpet121/Requirements-Tasker)**  
+   Turn a request into testable acceptance criteria for requirements review.
 
-<table>
-  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
-  <tbody>
-    <tr><td><code>03</code></td><td><strong><a href="https://github.com/jpet121/Requirements-Tasker">Requirements Tasker</a></strong></td><td>Turn a request into acceptance criteria you can test.</td></tr>
-    <tr><td><code>04</code></td><td><strong><a href="https://github.com/jpet121/Simplest-Solution-Tasker">Simplest Solution Tasker</a></strong></td><td>Compare designs and pick the simplest one that meets every requirement.</td></tr>
-    <tr><td><code>05</code></td><td><strong><a href="https://github.com/jpet121/Human-Workflow-Tasker">Human Workflow Tasker</a></strong></td><td>Build and test in stages, with checkpoints tied to requirements.</td></tr>
-    <tr><td><code>06</code></td><td><strong><a href="https://github.com/jpet121/Build-Quality-and-Cleanup">Build Quality and Cleanup</a></strong></td><td>Find defects in Python and Rust projects and verify each fix.</td></tr>
-    <tr><td><code>07</code></td><td><strong><a href="https://github.com/jpet121/100x-quality-speed">100X Quality &amp; Speed</a></strong></td><td>Benchmark changes on the same workload and check that tests still pass.</td></tr>
-    <tr><td><code>08</code></td><td><strong><a href="https://github.com/jpet121/Clean-Code-Docs">Clean Code Docs</a></strong></td><td>Simplify Python and Rust code and docs, then rerun the original tests.</td></tr>
-  </tbody>
-</table>
+3. **[Simplest Solution Tasker](https://github.com/jpet121/Simplest-Solution-Tasker)**  
+   Compare solution design options against every acceptance case before choosing what to build.
 
-## Oracle Cloud
+4. **[Human Workflow Tasker](https://github.com/jpet121/Human-Workflow-Tasker)**  
+   Take an approved solution through workflow design, testing and delivery with a handoff at each stage.
 
-<table>
-  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
-  <tbody>
-    <tr><td><code>09</code></td><td><strong><a href="https://github.com/jpet121/Enterprise-AI-Advisory-System">Enterprise AI Advisory System</a></strong></td><td>Check HCM and ERP proposals against Oracle Fusion Cloud documentation.</td></tr>
-    <tr><td><code>10</code></td><td><strong><a href="https://github.com/jpet121/K12-Calendar-Launcher">K–12 Calendar Launcher</a></strong></td><td>Assign school holidays in Excel and review updates before sending them to Oracle HCM.</td></tr>
-  </tbody>
-</table>
+5. **[Build Quality and Cleanup](https://github.com/jpet121/Build-Quality-and-Cleanup)**  
+   Audit Python and Rust projects and check cleanup claims against a saved baseline.
 
-## Publishing
+6. **[100x quality speed](https://github.com/jpet121/100x-quality-speed)**  
+   Compare performance optimization changes and an independent rebuild against the original using matched benchmarks and regression tests.
 
-<table>
-  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
-  <tbody>
-    <tr><td><code>11</code></td><td><strong><a href="https://github.com/jpet121/RepoCheck">RepoCheck</a></strong></td><td>Track code review findings from the first report through the retest.</td></tr>
-    <tr><td><code>12</code></td><td><strong><a href="https://github.com/jpet121/RepoBrief-Public">RepoBrief</a></strong></td><td>Draft a README, description and topics from the files in a repository.</td></tr>
-    <tr><td><code>13</code></td><td><strong><a href="https://github.com/jpet121/Repo-Auditor-Public">Repo Auditor</a></strong></td><td>Check for exposed secrets, broken links and duplicates before publishing.</td></tr>
-    <tr><td><code>14</code></td><td><strong><a href="https://github.com/jpet121/Profile-Curator-Public">Profile Curator</a></strong></td><td>Compare pinned repositories with your profile README to spot gaps and repeats.</td></tr>
-    <tr><td><code>15</code></td><td><strong><a href="https://github.com/jpet121/LinkedIn-Studio-Public">LinkedIn Studio</a></strong></td><td>Use public GitHub projects to draft updates for your LinkedIn profile.</td></tr>
-  </tbody>
-</table>
+7. **[Clean Code Docs](https://github.com/jpet121/Clean-Code-Docs)**  
+   Simplify Python and Rust projects. Compare both copies, rerun the original tests and review every finding before accepting changes.
 
-## Files and documents
+## Oracle Cloud and HCM
 
-<table>
-  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
-  <tbody>
-    <tr><td><code>16</code></td><td><strong><a href="https://github.com/jpet121/File-Whittle">File Whittle</a></strong></td><td>Filter and split large CSV, TSV and gzip files with limited memory.</td></tr>
-    <tr><td><code>17</code></td><td><strong><a href="https://github.com/jpet121/AI-Readable-Copies">AI Readable Copies</a></strong></td><td>Convert PDFs and Office files to Markdown locally, preserving links to images and sources.</td></tr>
-  </tbody>
-</table>
+Choose a tool for Oracle calendars or Oracle Fusion Cloud.
 
-## Other tools
+- **[K–12 Calendar Launcher](https://github.com/jpet121/K12-Calendar-Launcher)**  
+   Assign school holidays to multiple Oracle calendars in Excel and review the batch before submitting it to Oracle HCM.
 
-<table>
-  <thead><tr><th>#</th><th width="260" align="left">Project</th><th width="700" align="left">What it does</th></tr></thead>
-  <tbody>
-    <tr><td><code>18</code></td><td><strong><a href="https://github.com/jpet121/Folder-First-Builder">Folder-First Builder</a></strong></td><td>Build reusable AI tools with folders, instructions and templates.</td></tr>
-    <tr><td><code>19</code></td><td><strong><a href="https://github.com/jpet121/YouTube-Transcript-Tasker">YouTube Transcript Tasker</a></strong></td><td>Collect transcripts in batches and resume interrupted jobs with source links intact.</td></tr>
-  </tbody>
-</table>
+- **[Enterprise AI Advisory System](https://github.com/jpet121/Enterprise-AI-Advisory-System)**  
+   Check Oracle Fusion Cloud HCM and ERP claims against product documentation before committing to a proposal.
+
+## Publishing and Portfolio
+
+Check a repository, prepare its documentation and use the published work to update your portfolio.
+
+1. **[Repo Auditor](https://github.com/jpet121/Repo-Auditor-Public)**  
+   Check a local project for possible secrets, broken links and duplicate files before sharing it.
+
+2. **[RepoBrief](https://github.com/jpet121/RepoBrief-Public)**  
+   Create a GitHub README, About description and topics on Windows or Linux. RepoBrief checks code, README.md and AGENTS.md for relevant keywords.
+
+3. **[Profile Curator](https://github.com/jpet121/Profile-Curator-Public)**  
+   Review your GitHub profile locally. Compare up to six suggested pins and preview projects grouped by workflow or topic.
+
+4. **[LinkedIn Studio](https://github.com/jpet121/LinkedIn-Studio-Public)**  
+   Compare your LinkedIn profile with public GitHub projects and draft updates to About, Projects, Featured and Skills.
+
+## Other Independent Projects
+
+- **[RepoCheck](https://github.com/jpet121/RepoCheck)**  
+   Track a code review locally from the first finding to a retest, with a record of each decision and the evidence behind each fix.
+
+- **[YouTube Transcript Tasker](https://github.com/jpet121/YouTube-Transcript-Tasker)**  
+   Save YouTube transcripts from selected videos or a channel in one searchable text file. Review source links and possible caption gaps in a CSV report.
